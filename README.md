@@ -1,4 +1,4 @@
-# Jeu d'échecs web (Flask + Apache2)
+# Jeu d'échecs web (Flask + Apache2) ft chat GPT
 
 ## Fonctions
 - Échecs classiques et Chess960.
